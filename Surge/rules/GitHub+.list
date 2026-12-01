@@ -1,5 +1,5 @@
 # Name: GitHub+
-# Count: 82
+# Count: 80
 
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
@@ -54,7 +54,6 @@ DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github1s.com
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubcopilot.com
@@ -81,5 +80,4 @@ DOMAIN-SUFFIX,opensource.guide
 DOMAIN-SUFFIX,rawgit.com
 DOMAIN-SUFFIX,rawgithub.com
 DOMAIN-SUFFIX,repo.new
-DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,thegithubshop.com
