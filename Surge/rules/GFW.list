@@ -1,5 +1,5 @@
 # Name: GFW
-# Count: 8877
+# Count: 8876
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -3075,7 +3075,6 @@ DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github1s.com
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubcopilot.com
