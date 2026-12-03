@@ -3,8 +3,6 @@
   "rules": [
     {
       "domain": [
-        "youtubei.googleapis.com",
-        "yt3.ggpht.com",
         "yt3.googleusercontent.com"
       ]
     },
@@ -15,7 +13,6 @@
     },
     {
       "domain_suffix": [
-        "ads.youtube.com",
         "ggpht.cn",
         "ggpht.com",
         "googlevideo.com",
@@ -194,8 +191,14 @@
         "youtubekids.com",
         "youtubemobilesupport.com",
         "yt.be",
-        "yt3.ggpht.com",
         "ytimg.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^youtube\\..*$",
+        "^youtube\\..*\\..*$",
+        "^youtube\\.com\\..*$"
       ]
     },
     {
