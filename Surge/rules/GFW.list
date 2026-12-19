@@ -1,5 +1,5 @@
 # Name: GFW
-# Count: 8448
+# Count: 8451
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -2079,6 +2079,7 @@ DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,efreenews.com
 DOMAIN-SUFFIX,efukt.com
 DOMAIN-SUFFIX,eg
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
 DOMAIN-SUFFIX,eisbb.com
@@ -3921,6 +3922,7 @@ DOMAIN-SUFFIX,itemfix.com
 DOMAIN-SUFFIX,ithome.com.tw
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsaol.com
 DOMAIN-SUFFIX,itshidden.com
 DOMAIN-SUFFIX,itsky.it
@@ -4973,6 +4975,7 @@ DOMAIN-SUFFIX,nftstorage.link
 DOMAIN-SUFFIX,ng.mil
 DOMAIN-SUFFIX,nga.mil
 DOMAIN-SUFFIX,ngensis.com
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,nhk-ondemand.jp
 DOMAIN-SUFFIX,nhncorp.jp
