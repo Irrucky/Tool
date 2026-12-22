@@ -1,5 +1,5 @@
 # Name: GFW
-# Count: 8451
+# Count: 8470
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -75,6 +75,7 @@ DOMAIN-KEYWORD,fbcdn
 DOMAIN-KEYWORD,github
 DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,googlesource
 DOMAIN-KEYWORD,hotmail
 DOMAIN-KEYWORD,instagram
@@ -667,6 +668,7 @@ DOMAIN-SUFFIX,avoision.com
 DOMAIN-SUFFIX,avyahoo.com
 DOMAIN-SUFFIX,axios.com
 DOMAIN-SUFFIX,axureformac.com
+DOMAIN-SUFFIX,azabu-u.ac.jp
 DOMAIN-SUFFIX,azerbaycan.tv
 DOMAIN-SUFFIX,azerimix.com
 DOMAIN-SUFFIX,azirevpn.com
@@ -686,6 +688,7 @@ DOMAIN-SUFFIX,backend-v2.crixet.com
 DOMAIN-SUFFIX,backpackers.com.tw
 DOMAIN-SUFFIX,backtotiananmen.com
 DOMAIN-SUFFIX,bad.news
+DOMAIN-SUFFIX,badad.googleplex.com
 DOMAIN-SUFFIX,badiucao.com
 DOMAIN-SUFFIX,badjojo.com
 DOMAIN-SUFFIX,badoo.com
@@ -1172,7 +1175,6 @@ DOMAIN-SUFFIX,calendarz.com
 DOMAIN-SUFFIX,calgarychinese.ca
 DOMAIN-SUFFIX,calgarychinese.com
 DOMAIN-SUFFIX,calgarychinese.net
-DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,cam4.com
 DOMAIN-SUFFIX,cam4.jp
 DOMAIN-SUFFIX,cam4.sg
@@ -1613,6 +1615,7 @@ DOMAIN-SUFFIX,cosmic.monar.ch
 DOMAIN-SUFFIX,cosplayjav.pl
 DOMAIN-SUFFIX,costco.com
 DOMAIN-SUFFIX,cotweet.com
+DOMAIN-SUFFIX,couchcoaster.jp
 DOMAIN-SUFFIX,counter.social
 DOMAIN-SUFFIX,coursehero.com
 DOMAIN-SUFFIX,covenantswatch.org.tw
@@ -1804,6 +1807,7 @@ DOMAIN-SUFFIX,definebabe.com
 DOMAIN-SUFFIX,deja.com
 DOMAIN-SUFFIX,delcamp.net
 DOMAIN-SUFFIX,delicious.com
+DOMAIN-SUFFIX,delivery.dmkt-sp.jp
 DOMAIN-SUFFIX,demo.opera-mini.net
 DOMAIN-SUFFIX,demo.unlock-music.dev
 DOMAIN-SUFFIX,democrats.org
@@ -1935,10 +1939,19 @@ DOMAIN-SUFFIX,doub.io
 DOMAIN-SUFFIX,doubibackup.com
 DOMAIN-SUFFIX,doubiyunbackup.com
 DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,doubleclick-net.com
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick1.xyz
+DOMAIN-SUFFIX,doubleclick2.xyz
+DOMAIN-SUFFIX,doubleclick3.xyz
+DOMAIN-SUFFIX,doubleclick4.xyz
+DOMAIN-SUFFIX,doubleclick5.xyz
+DOMAIN-SUFFIX,doubleclick6.xyz
+DOMAIN-SUFFIX,doubleclickbygoogle.com
+DOMAIN-SUFFIX,doubleclicks.me
 DOMAIN-SUFFIX,doublethinklab.org
 DOMAIN-SUFFIX,doubmirror.cf
 DOMAIN-SUFFIX,douchi.space
@@ -2079,6 +2092,7 @@ DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,efreenews.com
 DOMAIN-SUFFIX,efukt.com
 DOMAIN-SUFFIX,eg
+DOMAIN-SUFFIX,ehg-youtube.hitbox.com
 DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
@@ -2738,7 +2752,6 @@ DOMAIN-SUFFIX,gettyimages.us
 DOMAIN-SUFFIX,getuploader.com
 DOMAIN-SUFFIX,gfbv.de
 DOMAIN-SUFFIX,gfgold.com.hk
-DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,gfsale.com
 DOMAIN-SUFFIX,gfw.org.ua
 DOMAIN-SUFFIX,gfw.press
@@ -3143,6 +3156,7 @@ DOMAIN-SUFFIX,googleadservices-cn.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,googleanalytics.com
+DOMAIN-SUFFIX,googleapi.club
 DOMAIN-SUFFIX,googleapis-cn.com
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,googleapis.com
@@ -3183,6 +3197,7 @@ DOMAIN-SUFFIX,googlephotos.com
 DOMAIN-SUFFIX,googleplay.com
 DOMAIN-SUFFIX,googleplus.com
 DOMAIN-SUFFIX,googlescholar.com
+DOMAIN-SUFFIX,googleseo.life
 DOMAIN-SUFFIX,googlesile.com
 DOMAIN-SUFFIX,googlesource.com
 DOMAIN-SUFFIX,googlestore.com
@@ -3901,7 +3916,6 @@ DOMAIN-SUFFIX,ismaelan.com
 DOMAIN-SUFFIX,ismalltits.com
 DOMAIN-SUFFIX,ismprofessional.net
 DOMAIN-SUFFIX,isohunt.com
-DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,israbox.com
 DOMAIN-SUFFIX,issues.chromium.org
 DOMAIN-SUFFIX,issuu.com
@@ -4403,6 +4417,7 @@ DOMAIN-SUFFIX,lyfhk.net
 DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,lzjscript.com
 DOMAIN-SUFFIX,lzmtnews.org
+DOMAIN-SUFFIX,m-78.jp
 DOMAIN-SUFFIX,m-sport.co.uk
 DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,m.moegirl.org
@@ -4982,6 +4997,8 @@ DOMAIN-SUFFIX,nhncorp.jp
 DOMAIN-SUFFIX,ni
 DOMAIN-SUFFIX,nic.cz.cc
 DOMAIN-SUFFIX,nic.gov
+DOMAIN-SUFFIX,nichibenren.or.jp
+DOMAIN-SUFFIX,nicorette.co.kr
 DOMAIN-SUFFIX,nicoseiga.jp
 DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,nighost.org
@@ -6375,6 +6392,7 @@ DOMAIN-SUFFIX,ss7.vzw.com
 DOMAIN-SUFFIX,ssglobal.co
 DOMAIN-SUFFIX,ssglobal.me
 DOMAIN-SUFFIX,ssh91.com
+DOMAIN-SUFFIX,ssl-youtube.2cnt.net
 DOMAIN-SUFFIX,ssl.webpack.de
 DOMAIN-SUFFIX,ssl443.org
 DOMAIN-SUFFIX,sspanel.net
@@ -7692,7 +7710,6 @@ DOMAIN-SUFFIX,windowsphoneme.com
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,windscribe.com
 DOMAIN-SUFFIX,windy.com
-DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,wingamestore.com
 DOMAIN-SUFFIX,wingy.site
 DOMAIN-SUFFIX,winning11.com
@@ -8041,6 +8058,8 @@ DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
+DOMAIN-SUFFIX,youtube.112.2o7.net
+DOMAIN-SUFFIX,youtube.2cnt.net
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al
 DOMAIN-SUFFIX,youtube.am
