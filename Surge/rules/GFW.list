@@ -1,5 +1,5 @@
 # Name: GFW
-# Count: 8470
+# Count: 8471
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -438,10 +438,7 @@ DOMAIN-SUFFIX,amnesty.tw
 DOMAIN-SUFFIX,amnestyusa.org
 DOMAIN-SUFFIX,amnyemachen.org
 DOMAIN-SUFFIX,amoiist.com
-DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,amplitude.com
-DOMAIN-SUFFIX,ampproject.com
-DOMAIN-SUFFIX,ampproject.net
 DOMAIN-SUFFIX,ampproject.org
 DOMAIN-SUFFIX,amtb-taipei.org
 DOMAIN-SUFFIX,amuletmc.com
@@ -1175,6 +1172,7 @@ DOMAIN-SUFFIX,calendarz.com
 DOMAIN-SUFFIX,calgarychinese.ca
 DOMAIN-SUFFIX,calgarychinese.com
 DOMAIN-SUFFIX,calgarychinese.net
+DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,cam4.com
 DOMAIN-SUFFIX,cam4.jp
 DOMAIN-SUFFIX,cam4.sg
@@ -2752,6 +2750,7 @@ DOMAIN-SUFFIX,gettyimages.us
 DOMAIN-SUFFIX,getuploader.com
 DOMAIN-SUFFIX,gfbv.de
 DOMAIN-SUFFIX,gfgold.com.hk
+DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,gfsale.com
 DOMAIN-SUFFIX,gfw.org.ua
 DOMAIN-SUFFIX,gfw.press
@@ -3916,6 +3915,7 @@ DOMAIN-SUFFIX,ismaelan.com
 DOMAIN-SUFFIX,ismalltits.com
 DOMAIN-SUFFIX,ismprofessional.net
 DOMAIN-SUFFIX,isohunt.com
+DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,israbox.com
 DOMAIN-SUFFIX,issues.chromium.org
 DOMAIN-SUFFIX,issuu.com
@@ -7710,6 +7710,7 @@ DOMAIN-SUFFIX,windowsphoneme.com
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,windscribe.com
 DOMAIN-SUFFIX,windy.com
+DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,wingamestore.com
 DOMAIN-SUFFIX,wingy.site
 DOMAIN-SUFFIX,winning11.com
