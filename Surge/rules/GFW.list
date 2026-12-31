@@ -1,5 +1,5 @@
 # Name: GFW
-# Count: 8527
+# Count: 8528
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -321,6 +321,7 @@ DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,adpl.org.hk
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
